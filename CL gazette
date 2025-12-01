@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CL Gazette — News</title>
+  <meta name="description" content="CL Gazette — Breaking news, world stories, technology, sports, and updates." />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+  <style>
+    :root{
+      --bg:#f5f7fa;
+      --text:#151515;
+      --muted:#666;
+      --accent:#c40000;
+      --card:#ffffff;
+      --radius:12px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0;font-family:Inter,system-ui,sans-serif}
+    body{background:var(--bg);color:var(--text);}    
+    header{background:var(--accent);color:white;padding:18px 0;box-shadow:0 3px 10px rgba(0,0,0,0.2)}
+    .container{max-width:1150px;margin:auto;padding:0 20px}
+    .logo{font-size:30px;font-weight:900;letter-spacing:-1px}
+    nav a{color:white;text-decoration:none;margin-left:16px;font-weight:600}
+    main{margin-top:26px}
+    .grid{display:grid;grid-template-columns:2fr 1fr;gap:26px}
+    .card{background:var(--card);padding:20px;border-radius:var(--radius);box-shadow:0 2px 6px rgba(0,0,0,0.08);margin-bottom:20px}
+    .headline{font-size:22px;font-weight:700;margin-bottom:8px}
+    .lead{color:var(--muted);margin-bottom:10px}
+    img{width:100%;border-radius:var(--radius)}
+    .section-title{font-size:20px;font-weight:800;margin:25px 0 10px}
+    footer{text-align:center;color:var(--muted);font-size:14px;margin:40px 0}
+    @media(max-width:850px){.grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;">
+      <div class="logo">CL Gazette</div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#world">World</a>
+        <a href="#tech">Tech</a>
+        <a href="#sports">Sports</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+
+      <!-- MAIN NEWS -->
+      <section>
+        <div class="card">
+          <img src="https://picsum.photos/900/450" />
+          <h1 class="headline">Breaking: Major Policy Shift Sends Markets Into Overdrive</h1>
+          <p class="lead">Economists react as global markets experience sudden growth after new legislation rollout.</p>
+        </div>
+
+        <!-- WORLD NEWS SECTION -->
+        <h2 class="section-title" id="world">World News</h2>
+        <div class="card">
+          <h3 class="headline">International Peace Summit Concludes With New Agreements</h3>
+          <p class="lead">Nations vow to collaborate on security and environmental goals.</p>
+        </div>
+        
+        <div class="card">
+          <h3 class="headline">Historic Trade Deal Opens New Global Routes</h3>
+          <p class="lead">Economic alliances strengthen as countries approve new shipping corridors.</p>
+        </div>
+
+        <!-- TECH NEWS -->
+        <h2 class="section-title" id="tech">Technology</h2>
+        <div class="card">
+          <h3 class="headline">AI Advances Transform Communication Platforms</h3>
+          <p class="lead">Developers reveal next-gen AI tools aimed at education, medicine, and automation.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="headline">Breakthrough Device Promises Longer Battery Life</h3>
+          <p class="lead">A new innovative cell design reduces waste and increases efficiency.</p>
+        </div>
+
+        <!-- SPORTS NEWS -->
+        <h2 class="section-title" id="sports">Sports</h2>
+        <div class="card">
+          <h3 class="headline">Championship Finals Deliver Stunning Upset Victory</h3>
+          <p class="lead">The underdog team dominates in a historic final match performance.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="headline">New Stars Emerge in Regional Sports Leagues</h3>
+          <p class="lead">Young athletes gain global attention after groundbreaking seasons.</p>
+        </div>
+      </section>
+
+      <!-- SIDEBAR -->
+      <aside>
+        <div class="card">
+          <h3 style="font-size:18px;font-weight:800;margin-bottom:12px">Trending Now</h3>
+          <ul style="list-style:none;padding-left:0;color:var(--muted);font-size:15px;line-height:1.6">
+            <li>• Weather warnings: Storm system intensifies</li>
+            <li>• Travel trends for 2025 gaining momentum</li>
+            <li>• Analysts discuss inflation recovery</li>
+            <li>• New movie release breaks records</li>
+            <li>• Health experts reveal new study results</li>
+          </ul>
+        </div>
+
+        <div class="card" id="contact">
+          <h3 style="font-size:18px;font-weight:800;margin-bottom:12px">Contact CL Gazette</h3>
+          <p style="color:var(--muted);">Email: editor@clgazette.com</p>
+          <p style="color:var(--muted);">Phone: +1 (555) 381-2201</p>
+        </div>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer>
+    © 2025 CL Gazette — All rights reserved.
+  </footer>
+
+</body>
+</html>
